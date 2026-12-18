@@ -372,7 +372,7 @@ export default function Portfolio() {
                   </div>
 
                   <div style={{ marginTop: "20px", borderTop: `1px solid ${P.borderLight}`, paddingTop: "20px", display: "flex", gap: "10px" }}>
-                    <a href="https://github.com/Dhruv-Chaudharyy" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", flex: 1 }}>
+                    <a href="https://github.com/git-dhruvchaudhary" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", flex: 1 }}>
                       <button className="btn-secondary" style={{ width: "100%", fontSize: "10px", padding: "10px 0" }}>GitHub ↗</button>
                     </a>
                     <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", flex: 1 }}>
@@ -593,7 +593,7 @@ export default function Portfolio() {
             <a href="mailto:chaudharyd2003@gmail.com" style={{ textDecoration: "none" }}>
               <button className="btn-primary">Email Me</button>
             </a>
-            <a href="https://github.com/Dhruv-Chaudharyy" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
+            <a href="https://github.com/git-dhruvchaudhary" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
               <button className="btn-secondary">GitHub ↗</button>
             </a>
             <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
