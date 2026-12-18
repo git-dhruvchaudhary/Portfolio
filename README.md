@@ -1,105 +1,16 @@
-# 🌐 Personal Portfolio Website
+# React + Vite
 
-A modern, responsive portfolio website built with **React.js** to showcase my projects, technical skills, certifications, and achievements. The website provides an interactive experience with smooth animations, responsive layouts, and an intuitive user interface.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## 🚀 Features
+Currently, two official plugins are available:
 
-- Responsive design for desktop, tablet, and mobile devices
-- Modern and clean user interface
-- About Me section
-- Skills and Technologies
-- Projects showcase
-- Certifications & Achievements
-- Contact section with social links
-- Smooth scrolling and animations
-- Fast loading and optimized performance
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🛠️ Tech Stack
+## React Compiler
 
-### Frontend
-- React.js
-- JavaScript (ES6+)
-- HTML5
-- CSS3
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Tools
-- Git
-- GitHub
-- VS Code
+## Expanding the ESLint configuration
 
-## 📂 Project Structure
-
-```
-portfolio/
-│
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── pages/
-│   ├── styles/
-│   ├── App.js
-│   └── index.js
-│
-├── package.json
-└── README.md
-```
-
-## 📸 Sections
-
-- Home
-- About
-- Skills
-- Projects
-- Contact
-
-## 💻 Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/yourusername/portfolio.git
-```
-
-Navigate to the project folder
-
-```bash
-cd portfolio
-```
-
-Install dependencies
-
-```bash
-npm install
-```
-
-Start the development server
-
-```bash
-npm start
-```
-
-For Vite projects
-
-```bash
-npm run dev
-```
-
-## 🎯 Future Improvements
-
-- Dark/Light theme toggle
-- Blog section
-- Project filtering
-- Download Resume feature
-- Admin dashboard for content management
-- Multilingual support
-
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/your-profile
-- GitHub: https://github.com/yourusername
-- Email: your.email@example.com
-
----
-
-⭐ If you found this project helpful, consider giving it a star!
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
