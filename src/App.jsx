@@ -36,7 +36,7 @@ const projects = [
     category: "Fullstack / React",
     description:
       "A customer complaint management system with a React frontend and Python backend. Implemented real-time complaint tracking, and analytics dashboards for better customer service.",
-    tech: ["React", "Tailwind", "Framer Motion"],journey
+    tech: ["React", "Tailwind", "Framer Motion"],
     color: "#ede8f5",
     accent: "#5a3a9a",
     github: "https://github.com/git-dhruvchaudhary/AI-Customer-Complaint-System",
