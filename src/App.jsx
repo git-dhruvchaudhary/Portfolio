@@ -27,7 +27,7 @@ const projects = [
     tech: ["React", "Python", "MongoDB"],
     color: "#e6f0f7",
     accent: "#1a5a8a",
-    github: "https://github.com/Dhruv-Chaudharyy/InsightLearnAI---V2",
+    github: "https://github.com/git-dhruvchaudhary/Insight_LearnAI",
   },
   {
     id: "02",
@@ -39,7 +39,7 @@ const projects = [
     tech: ["React", "Tailwind", "Framer Motion"],journey
     color: "#ede8f5",
     accent: "#5a3a9a",
-    github: "https://github.com/Dhruv-Chaudharyy/Portfolio-",
+    github: "https://github.com/git-dhruvchaudhary/AI-Customer-Complaint-System",
   },
   {
     id: "03",
@@ -51,7 +51,7 @@ const projects = [
     tech: ["Python", "Streamlit", "MediaPipe", "Groq"],
     color: "#f0f4e8",
     accent: "#4a6a1a",
-    github: "https://github.com/Dhruv-Chaudharyy/Gym-coachAI",
+    github: "https://github.com/git-dhruvchaudhary/AI_GymCoach",
   },
 ];
 
